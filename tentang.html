@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Literasi Remaja</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+        /* ===== RESET ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* ===== HEADER ===== */
+        header.header {
+            background: linear-gradient(135deg, #8fb9a8, #a8cfc1);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            border-bottom-left-radius: 22px;
+            border-bottom-right-radius: 22px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #fff;
+        }
+
+        header nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        header nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background: #fff;
+            transition: width 0.3s;
+        }
+
+        header nav a:hover::after {
+            width: 100%;
+        }
+
+        header nav a:hover {
+            color: #333;
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        main.literasi {
+            max-width: 800px;
+            margin: 80px auto 100px;
+            padding: 0 20px;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 13px;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            color: #6a9c8a;
+            margin-bottom: 12px;
+        }
+
+        .main-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.6rem;
+            color: #3b5d50;
+            margin-bottom: 24px;
+            line-height: 1.3;
+        }
+
+        .lead {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 18px;
+        }
+
+        main.literasi p {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 18px;
+        }
+
+        blockquote {
+            border-left: 4px solid #8fb9a8;
+            padding-left: 20px;
+            margin: 30px 0;
+            font-style: italic;
+            color: #444;
+            background: #f0f7f5;
+            border-radius: 12px;
+            padding: 18px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #3b5d50;
+            margin: 50px 0 20px;
+        }
+
+        .point-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 30px;
+        }
+
+        .point-list li {
+            margin-bottom: 12px;
+            padding-left: 24px;
+            position: relative;
+            font-size: 1rem;
+            color: #555;
+        }
+
+        .point-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #8fb9a8;
+            font-size: 1.3rem;
+            line-height: 1;
+        }
+
+        /* ===== FOOTER ===== */
+        footer.footer {
+            background-color: #3b5d50;
+            color: #eaf4f0;
+            text-align: center;
+            padding: 28px 20px;
+            font-size: 14px;
+            border-top-left-radius: 22px;
+            border-top-right-radius: 22px;
+            margin-top: 50px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media screen and (max-width: 768px) {
+            .main-title {
+                font-size: 2rem;
+            }
+
+            .lead, main.literasi p {
+                font-size: 0.95rem;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            header nav a {
+                margin: 8px 10px 0 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <h1>RemajaLit</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="rekomendasi.html">Rekomendasi</a>
+        <a href="resensi.html">Resensi</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<main class="literasi">
+
+    <h3 class="section-label">Tentang Literasi</h3>
+
+    <h1 class="main-title">
+        Literasi: Bekal Remaja<br>
+        di Era Informasi
+    </h1>
+
+    <p class="lead">
+        Literasi adalah kemampuan penting yang membantu remaja memahami dunia
+        di tengah arus informasi yang terus bergerak.
+    </p>
+
+    <p>
+        Literasi bukan hanya soal membaca dan menulis, tetapi juga tentang
+        memahami makna, berpikir kritis, serta menggunakan informasi
+        secara bijak dalam kehidupan sehari-hari.
+    </p>
+
+    <p>
+        Di era digital, informasi datang dengan cepat melalui media sosial
+        dan internet. Tanpa literasi yang baik, remaja mudah terjebak
+        pada informasi keliru dan cara berpikir yang tidak kritis.
+    </p>
+
+    <blockquote>
+        Membaca mengajarkan kita untuk melambat sejenak,
+        berpikir lebih dalam,
+        dan memahami dunia dengan cara yang lebih manusiawi.
+    </blockquote>
+
+    <h2>Mengapa Literasi Penting?</h2>
+
+    <ul class="point-list">
+        <li>Melatih remaja berpikir kritis dan tidak mudah percaya hoaks</li>
+        <li>Menumbuhkan kebiasaan membaca dan belajar mandiri</li>
+        <li>Membantu pengambilan keputusan yang lebih bijak</li>
+        <li>Meningkatkan kemampuan berkomunikasi dengan baik</li>
+    </ul>
+
+    <h2>Literasi di Dunia Digital</h2>
+
+    <p>
+        Literasi digital membantu remaja menggunakan teknologi secara cerdas,
+        etis, dan bertanggung jawab, termasuk dalam menyaring informasi,
+        menggunakan media sosial, dan menghargai karya orang lain.
+    </p>
+
+</main>
+
+<footer class="footer">
+    <p>© 2025 RemajaLit</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

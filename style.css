@@ -1,0 +1,847 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #ffffff;
+    color: #2f2f2f;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, #8fb9a8, #a8cfc1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom-left-radius: 22px;
+    border-bottom-right-radius: 22px;
+}
+
+header h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    color: #ffffff;
+    letter-spacing: 0.4px;
+}
+
+/* ===== NAVIGATION ===== */
+nav a {
+    text-decoration: none;
+    color: #f6fffb;
+    font-weight: 600;
+    font-size: 16px;
+    margin-left: 20px;
+    position: relative;
+    transition: opacity 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+nav a::after {
+    content: "";
+    width: 0;
+    height: 2px;
+    background-color: #e7fff5;
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ===== HERO (POSISI NAIK) ===== */
+.hero {
+    background-color: #ffffff;
+    padding: 60px 20px 100px; /* ATAS DIPERKECIL */
+    text-align: center;
+}
+
+.hero-text {
+    margin-top: -20px; /* TEKS NAIK */
+}
+
+#hero-title {
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    color: #3b5d50;
+    margin-bottom: 22px;
+    line-height: 1.3;
+}
+
+.hero-text p {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: 18px;
+    color: #555;
+}
+
+/* ===== BUTTON ===== */
+.hero-btn {
+    display: inline-block;
+    margin-top: 36px;
+    background-color: #8fb9a8;
+    color: white;
+    padding: 14px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #729f8e;
+    transform: translateY(-3px);
+}
+
+/* ===== FITUR (LEBIH NAIK & LEBIH MENARIK) ===== */
+.fitur {
+    background: linear-gradient(180deg, #f4faf7, #ffffff);
+    padding: 25px 40px 90px; /* JAUH LEBIH NAIK */
+    position: relative;
+    margin-top: -40px;       /* TARIK KE ATAS */
+}
+
+/* Judul Section */
+.fitur h2 {
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #3b5d50;
+    letter-spacing: 0.5px;
+}
+
+/* Garis dekoratif */
+.fitur h2::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    background: linear-gradient(90deg, #8fb9a8, #5f8f7d);
+    margin: 18px auto 0;
+    border-radius: 10px;
+}
+
+/* Grid */
+.fitur-box {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 42px;
+}
+
+/* Card */
+.fitur-item {
+    background-color: #ffffff;
+    padding: 45px 30px;
+    border-radius: 26px;
+    text-align: center;
+    box-shadow: 0 18px 45px rgba(0,0,0,0.08);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    font-size: 42px; /* emoji besar & jelas */
+}
+
+/* Hover */
+.fitur-item:hover {
+    transform: translateY(-14px) scale(1.02);
+    box-shadow: 0 28px 65px rgba(0,0,0,0.15);
+}
+
+/* Judul card */
+.fitur-item h3 {
+    margin-top: 20px;
+    margin-bottom: 14px;
+    color: #3b5d50;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+/* Deskripsi */
+.fitur-item p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.75;
+}
+
+/* Aksen dekoratif */
+.fitur-item::before {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    background: radial-gradient(circle, rgba(143,185,168,0.25), transparent 70%);
+    border-radius: 50%;
+    top: -50px;
+    right: -50px;
+}
+
+/* ===== RESPONSIVE FITUR ===== */
+@media (max-width: 768px) {
+    .fitur {
+        padding: 20px 20px 70px;
+        margin-top: -20px;
+    }
+
+    .fitur h2 {
+        font-size: 26px;
+    }
+
+    .fitur-item {
+        font-size: 34px;
+    }
+}
+
+
+/* ===== CTA ===== */
+.cta {
+    background-color: #f2f6f4;
+    text-align: center;
+    padding: 70px 20px;
+    margin: 60px 30px;
+    border-radius: 30px;
+}
+
+.cta h2 {
+    font-family: "Playfair Display", serif;
+    color: #3b5d50;
+    font-size: 28px;
+}
+
+.cta p {
+    margin: 16px 0 26px;
+    color: #555;
+    font-size: 16px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #3b5d50;
+    color: #eaf4f0;
+    text-align: center;
+    padding: 28px 20px;
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+footer p {
+    opacity: 0.9;
+}
+
+/* ===== REKOMENDASI ===== */
+.rekomendasi {
+    padding: 65px 30px;
+    background-color: #ffffff;
+}
+
+.rekomendasi h2 {
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    color: #3b5d50;
+    margin-bottom: 40px;
+}
+
+.rekomendasi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 34px;
+}
+
+.rekom-card {
+    background-color: #fafafa;
+    border-radius: 20px;
+    padding: 26px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.rekom-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.1);
+}
+
+.rekom-card img {
+    width: 135px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.rekom-card h3 {
+    color: #3b5d50;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.rekom-card p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 14px;
+}
+
+.rekom-card a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    color: #8fb9a8;
+}
+
+.rekom-card a:hover {
+    color: #5f8f7d;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    #hero-title {
+        font-size: 30px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .hero-btn {
+        font-size: 15px;
+        padding: 12px 30px;
+    }
+
+    .hero-text {
+        margin-top: 0;
+    }
+}
+
+/* ===== TENTANG – ESTETIK TENANG ===== */
+.tentang-editorial {
+    max-width: 720px;
+    margin: 90px auto 120px;
+    padding: 0 20px;
+    color: #2f2f2f;
+}
+
+/* Judul */
+.tentang-headline {
+    font-family: "Playfair Display", serif;
+    font-size: 44px;
+    line-height: 1.35;
+    margin-bottom: 28px;
+    color: #3b5d50;
+}
+
+/* Lead */
+.tentang-lead {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #555;
+    margin-bottom: 26px;
+}
+
+/* Paragraf utama */
+.tentang-text {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #555;
+    margin-bottom: 50px;
+}
+
+/* Kutipan */
+.tentang-quote {
+    border-left: 3px solid #8fb9a8;
+    padding-left: 22px;
+    margin-bottom: 50px;
+}
+
+.tentang-quote p {
+    font-style: italic;
+    color: #444;
+    line-height: 1.8;
+}
+
+/* Poin */
+.tentang-points p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+    color: #444;
+}
+
+.tentang-points strong {
+    color: #3b5d50;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tentang-headline {
+        font-size: 30px;
+    }
+
+    .tentang-lead,
+    .tentang-text {
+        font-size: 16px;
+    }
+}
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #ffffff;
+    color: #2f2f2f;
+    line-height: 1.9;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #8fb9a8, #a8cfc1);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+}
+
+.header h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    color: #ffffff;
+}
+
+.header nav a {
+    color: #f6fffb;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* MAIN CONTENT */
+.literasi {
+    max-width: 720px;
+    margin: 100px auto 120px;
+    padding: 0 22px;
+}
+
+/* LABEL */
+.section-label {
+    display: inline-block; /* atau block */
+    font-size: 2rem; /* lebih besar */
+    font-weight: 600; /* tebal */
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #6a9c8a;
+    margin-bottom: 18px;
+}
+
+
+/* TITLE */
+.main-title {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    line-height: 1.4;
+    color: #3b5d50;
+    margin-bottom: 28px;
+}
+
+/* TEXT */
+.literasi p {
+    font-size: 16.5px;
+    color: #555;
+    margin-bottom: 22px;
+}
+
+/* LEAD */
+.lead {
+    font-size: 17.5px;
+}
+
+/* QUOTE */
+blockquote {
+    border-left: 3px solid #8fb9a8;
+    padding-left: 20px;
+    margin: 40px 0;
+    font-style: italic;
+    color: #444;
+}
+
+/* SUBTITLE */
+.literasi h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    color: #3b5d50;
+    margin: 50px 0 20px;
+}
+
+/* LIST */
+.point-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.point-list li {
+    margin-bottom: 14px;
+    padding-left: 22px;
+    position: relative;
+    font-size: 16px;
+    color: #555;
+}
+
+.point-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #8fb9a8;
+    font-size: 22px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #3b5d50;
+    color: #eaf4f0;
+    text-align: center;
+    padding: 26px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 28px;
+    }
+
+    .literasi p {
+        font-size: 15.5px;
+    }
+}
+/* ===== KONTAK – ESTETIK ===== */
+.contact-page {
+    max-width: 720px;
+    margin: 100px auto 120px;
+    padding: 0 22px;
+    text-align: center;
+}
+
+/* Label kecil */
+.contact-label {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #8fb9a8;
+    margin-bottom: 18px;
+}
+
+/* Judul */
+.contact-title {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    line-height: 1.4;
+    color: #3b5d50;
+    margin-bottom: 26px;
+}
+
+/* Deskripsi */
+.contact-desc {
+    font-size: 16.5px;
+    line-height: 1.9;
+    color: #555;
+    margin-bottom: 50px;
+}
+
+/* Card Form */
+.contact-card {
+    background-color: #f7faf9;
+    padding: 40px 36px;
+    border-radius: 28px;
+}
+
+/* Form */
+.form-group {
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #3b5d50;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    border: 1px solid #dfeee8;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #8fb9a8;
+}
+
+/* Button */
+.contact-card button {
+    display: block;
+    margin: 30px auto 0;
+    background-color: #8fb9a8;
+    color: white;
+    border: none;
+    padding: 14px 36px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.contact-card button:hover {
+    background-color: #6f9f8c;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .contact-title {
+        font-size: 28px;
+    }
+
+    .contact-desc {
+        font-size: 15.5px;
+    }
+
+    .contact-card {
+        padding: 30px 22px;
+    }
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f2f6f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #3b5d50;
+    color: #fff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #fcd34d;
+}
+
+.resensi {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.resensi h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #3b5d50;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.resensi-container {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 kolom */
+    gap: 20px;
+}
+
+.resensi-card {
+    background: #F8FBFF;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.resensi-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.resensi-card h3 {
+    color: #3b5d50;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.resensi-card p {
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #8fb9a8;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background-color: #8fb9a8;
+}
+
+/* Responsive HP */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header nav a {
+        margin: 5px 10px 0 0;
+    }
+}
+/* ===== HEADER ===== */
+header {
+    background-color: #8fb9a8; /* header konsisten */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom-left-radius: 22px;
+    border-bottom-right-radius: 22px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #ffffff; /* judul header putih */
+}
+
+header nav a {
+    color: #ffffff; /* link navigasi putih */
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #8fb9a8; /* warna hover agar kontras */
+}
+
+.contact-label {
+    display: inline-block;  /* supaya bisa diperbesar */
+    font-size: 2rem;        /* ukuran font lebih besar */
+    font-weight: 600;       /* tebal */
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #8fb9a8;
+    margin-bottom: 18px;
+}
+
+header.header {
+    background: linear-gradient(135deg, #8fb9a8, #8fb9a8);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom-left-radius: 22px;
+    border-bottom-right-radius: 22px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+header.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem; /* sama seperti home */
+    color: #ffffff;
+}
+
+header.header nav a {
+    color: #ffffff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    position: relative;
+    transition: all 0.3s;
+}
+
+header.header nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: #fff;
+    transition: width 0.3s;
+}
+
+header.header nav a:hover::after {
+    width: 100%;
+}
+
+header.header nav a:hover {
+    color: #8fb9a8; /* hover sama seperti home */
+}
+
+/* Responsive Header */
+@media screen and (max-width: 768px) {
+    header.header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header.header nav a {
+        margin: 8px 10px 0 0;
+    }
+}
